@@ -88,6 +88,7 @@ export interface PublicCatalogItem {
   name: string;
   brand?: string;
   category?: string;
+  gender?: string; // e.g. 'Mujer' | 'Varón' | 'Unisex'
   presentation?: string;
   sku?: string;
   image: string;
