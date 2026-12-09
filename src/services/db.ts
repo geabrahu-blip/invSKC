@@ -55,6 +55,7 @@ const syncToPublicCatalog = async (item: InventoryItem) => {
     name: item.name,
     brand: item.brand || '',
     category: item.category || '',
+    gender: item.gender || '',
     presentation: item.presentation || '',
     sku: item.sku || '',
     image: item.image || '',
